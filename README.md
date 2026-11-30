@@ -9,7 +9,7 @@ Provides code completion, hover information, go-to-definition, and diagnostics f
 
 ## Prerequisites
 
-- VS Code or VSCodium 1.136 or later
+- VS Code or VSCodium 1.140 or later
 - [Maho](https://mahocommerce.com) 26.5 or later
 - PHP available on your PATH (or configured via settings)
 
